@@ -1,7 +1,6 @@
-# data_intern_task3
 # Task 3: Dashboard Design - Amazon Sales Analysis
 
-An interactive business intelligence dashboard designed in **Power BI / Tableau** to analyze product pricing, discount strategies, customer rating distributions, and volume drivers across Amazon sales listings.
+An interactive business intelligence dashboard designed in **Power BI** to analyze pricing patterns, discount distributions, customer ratings, and top-selling product categories across Amazon listings.
 
 ---
 
@@ -10,11 +9,10 @@ An interactive business intelligence dashboard designed in **Power BI / Tableau*
 ```text
 data_intern_task3_dashboard/
 ├── data/
-│   └── cleaned_amazon_sales.csv      # Preprocessed Amazon sales dataset
+│   └── cleaned_amazon_sales.csv      # Processed dataset
 ├── dashboard/
-│   ├── amazon_sales_dashboard.pbix   # Power BI Dashboard file
-│   └── screenshots/                  # Visual evidence and screenshots
-├── presentation/
-│   └── Task3_Executive_Summary.pptx   # Executive presentation for stakeholders
-├── interview_prep.md                 # Answers to Task 3 interview questions
-└── README.md                         # Documentation
+│   └── amazon_sales_dashboard.pbix   # Power BI file
+├── screenshots/
+│   ├── dashboard_overview.png        # Overview screenshot
+│   └── filtered_category_view.png    # Filtered view screenshot
+└── README.md                         # Documentation                       
