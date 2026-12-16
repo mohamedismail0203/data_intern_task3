@@ -4,7 +4,7 @@ An interactive business intelligence dashboard designed in **Power BI** to analy
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 data_intern_task3_dashboard/
